@@ -1,0 +1,15 @@
+This is a representation of an unfinished function a group member is working on.
+This is a new change from Nick Althoff
+This is a new change from Maria Waller
+This is a new change from Benjamin Campbell
+<<<<<<< Updated upstream
+
+This is the changes made to this branch while you were working on rb-test
+This is the changes made to this beanch while working on rb-test(Maria Waller)
+=======
+main
+main
+
+This is the changes made to this branch while you were working on rb-test
+This is the changes made to this branch while you were working on rb-test(Maria Waller)
+>>>>>>> Stashed changes
